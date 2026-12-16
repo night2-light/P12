@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Vik's game interests</title>
+<link>https://night2-light.github.io/P12/</link>
+<description>Blog about game interests and ratings</description>
+
+
+<item>
+<title>Primera entrada del blog</title>
+<link>https://night2-light.github.io/P12/entradas/entrada1.html</link>
+<guid isPermaLink="false">BLOG001-</guid>
+<pubDate>---</pubDate>
+<description>---</description>
+<enclosure url="---" length="---" type="---"/>
+</item>
+
+
+
+</channel>
+</rss>
